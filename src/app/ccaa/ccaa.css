@@ -1,0 +1,67 @@
+.ccaa-container {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    padding: 40px 20px;
+    min-height: 100vh;
+  }
+
+  .header-section {
+    text-align: center;
+    color: white;
+    margin-bottom: 50px;
+  }
+
+  .header-section h1 {
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+    font-size: 3.5rem;
+    margin-bottom: 15px;
+  }
+
+  .header-section .lead {
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 1.25rem;
+  }
+
+  .ccaa-grid {
+    padding: 0 15px;
+  }
+
+  .ccaa-card {
+    border: none;
+    border-radius: 15px;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    overflow: hidden;
+    background: white;
+  }
+
+  .ccaa-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2) !important;
+  }
+
+  .ccaa-card .card-title {
+    font-size: 1.3rem;
+    color: #667eea;
+    transition: color 0.3s;
+  }
+
+  .ccaa-card:hover .card-title {
+    color: #764ba2;
+  }
+
+  .ccaa-card .btn-primary {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border: none;
+    border-radius: 8px;
+    transition: all 0.3s;
+  }
+
+  .ccaa-card .btn-primary:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+  }
+
+  .spinner-lg {
+    width: 4rem;
+    height: 4rem;
+    color: white;
+  }

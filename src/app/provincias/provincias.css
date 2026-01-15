@@ -1,0 +1,57 @@
+.provincias-container {
+    background: linear-gradient(135deg, #018f04 0%, #51fe00 100%);
+    padding: 40px 20px;
+    min-height: 100vh;
+  }
+
+  .header-section {
+    color: white;
+    margin-bottom: 50px;
+  }
+
+  .header-section h1 {
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+    font-size: 3.5rem;
+    margin-bottom: 15px;
+  }
+
+  .header-section .lead {
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 1.25rem;
+  }
+
+  .provincias-grid {
+    padding: 0 15px;
+  }
+
+  .provincia-card {
+    border: none;
+    border-radius: 15px;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    background: white;
+  }
+
+  .provincia-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2) !important;
+  }
+
+  .provincia-card .card-title {
+    font-size: 1.3rem;
+    color: #6eff2b;
+  }
+
+  .provincia-card:hover .card-title {
+    color: #ceff65;
+  }
+
+  .provincia-card .btn-info {
+    background: linear-gradient(135deg, #ceff65 0%, #6eff2b 100%);
+    border: none;
+    border-radius: 8px;
+  }
+
+  .provincia-card .btn-info:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(245, 87, 108, 0.4);
+  }

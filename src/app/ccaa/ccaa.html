@@ -1,0 +1,48 @@
+<div class="container-fluid min-vh-100 ccaa-container">
+  <div class="header-section">
+    <h1 class="display-4 fw-bold mb-2">Comunidades Autónomas</h1>
+  </div>
+
+  @if (loading()) {
+    <div class="text-center py-5">
+      <div class="spinner-border spinner-lg" role="status">
+        <span class="visually-hidden">Cargando...</span>
+      </div>
+      <p class="mt-3 text-muted">Cargando comunidades autónomas...</p>
+    </div>
+  }
+
+  @if (error()) {
+    <div class="alert alert-danger alert-dismissible fade show" role="alert">
+      <strong>Error:</strong> {{ error() }}
+    </div>
+  }
+
+  @if (!loading() && !error() && ccaaList().length > 0) {
+    <div class="row g-4 ccaa-grid">
+      @for (ccaa of ccaaList(); track ccaa.code) {
+        <div class="col-lg-4 col-md-6 col-sm-12">
+          <div class="card ccaa-card h-100 shadow-sm">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title fw-bold text-primary mb-3">{{ ccaa.label }}</h5>
+              <p class="card-text text-muted small">
+                <span class="badge bg-light text-dark">Código: {{ ccaa.code }}</span>
+              </p>
+              <a [routerLink]="['/provincias', ccaa.code]" class="btn btn-primary btn-sm mt-auto align-self-start">
+                <i class="bi bi-arrow-right"></i> Ver Provincias
+              </a>
+            </div>
+          </div>
+        </div>
+      }
+    </div>
+  }
+
+  @if (!loading() && !error() && ccaaList().length === 0) {
+    <div class="alert alert-info text-center">
+      <i class="bi bi-info-circle"></i> No hay comunidades autónomas disponibles.
+    </div>
+  }
+</div>
+
+
